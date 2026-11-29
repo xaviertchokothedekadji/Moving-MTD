@@ -116,6 +116,7 @@
     </section>
 
     <!-- Formulaire d'estimation interactif -->
+        <!-- Formulaire d'estimation interactif -->
     <section id="estimation" class="section">
         <div class="quote-box">
             <div class="quote-info">
@@ -131,3 +132,94 @@
                 <label data-fr="Type de service" data-en="Service Type">Type de service</label>
                 <select id="service-select">
                     <option value="Studio / 1 ½ - 2 ½">Studio / 1 ½ - 2 ½</option>
+                    <option value="Appartement 3 ½ - 4 ½">Appartement 3 ½ - 4 ½</option>
+                    <option value="Grand logement 5 ½ / Maison">Grand logement 5 ½ / Maison</option>
+                    <option value="Entreposage / Transport simple">Entreposage / Transport simple</option>
+                </select>
+
+                <label data-fr="Quartier de départ" data-en="Starting Neighborhood">Quartier de départ</label>
+                <input type="text" placeholder="Ex: Côte-des-Neiges, Rosemont, Plateau...">
+
+                <a href="tel:4384052712" class="btn-primary full-width" data-fr="Appeler pour confirmer le tarif →" data-en="Call to confirm rate →">Appeler pour confirmer le tarif →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section FAQ -->
+    <section id="faq" class="section">
+        <div class="section-header">
+            <span class="subtitle">FAQ</span>
+            <h2 data-fr="Questions fréquentes" data-en="Frequently Asked Questions">Questions fréquentes</h2>
+        </div>
+
+        <div class="faq-list">
+            <details>
+                <summary data-fr="Fournissez-vous le matériel de protection pour les meubles ?" data-en="Do you provide protective materials for furniture?">Fournissez-vous le matériel de protection pour les meubles ?</summary>
+                <p data-fr="Oui, tous nos camions sont équipés de couvertures matelassées, de pellicule plastique rétractable, de sangles et de diables pour protéger vos biens." data-en="Yes, all our trucks come equipped with padded moving blankets, shrink wrap, straps, and dollies to protect your belongings.">Oui, tous nos camions sont équipés de couvertures matelassées, de pellicule plastique rétractable, de sangles et de diables pour protéger vos biens.</p>
+            </details>
+            <details>
+                <summary data-fr="Quels secteurs de Montréal desservez-vous ?" data-en="Which areas of Montreal do you serve?">Quels secteurs de Montréal desservez-vous ?</summary>
+                <p data-fr="Basés sur la rue Hamilton à Montréal, nous desservons toute l'île de Montréal ainsi que la Rive-Sud et Laval." data-en="Based on Hamilton Street in Montreal, we serve the entire Island of Montreal as well as the South Shore and Laval.">Basés sur la rue Hamilton à Montréal, nous desservons toute l'île de Montréal ainsi que la Rive-Sud et Laval.</p>
+            </details>
+            <details>
+                <summary data-fr="Quelles sont vos heures d'ouverture ?" data-en="What are your opening hours?">Quelles sont vos heures d'ouverture ?</summary>
+                <p data-fr="Nous sommes ouverts et joignables au (438) 405-2712 jusqu'à 20h00 pour répondre à vos questions et planifier votre déménagement." data-en="We are open and reachable at (438) 405-2712 until 8:00 PM to answer your questions and schedule your move.">Nous sommes ouverts et joignables au (438) 405-2712 jusqu'à 20h00 pour répondre à vos questions et planifier votre déménagement.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- Section Contact dédiée -->
+    <section id="contact" class="section">
+        <div class="section-header">
+            <span class="subtitle" data-fr="NOUS JOINDRE" data-en="CONTACT US">NOUS JOINDRE</span>
+            <h2 data-fr="Contact & Coordonnées" data-en="Contact & Location">Contact & Coordonnées</h2>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">📞</div>
+                <h3 data-fr="Téléphone & Soumissions" data-en="Phone & Quotes">Téléphone & Soumissions</h3>
+                <p><a href="tel:4384052712" style="color: #1d4ed8; font-weight: 800; font-size: 1.2rem; text-decoration: none;">(438) 405-2712</a></p>
+                <p data-fr="Ouvert tous les jours jusqu'à 20h00" data-en="Open daily until 8:00 PM">Ouvert tous les jours jusqu'à 20h00</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📍</div>
+                <h3 data-fr="Adresse à Montréal" data-en="Montreal Address">Adresse à Montréal</h3>
+                <p>6345 Rue Hamilton, Montréal, QC H3S 1M8</p>
+                <p data-fr="Desservant tout le Grand Montréal" data-en="Serving Greater Montreal">Desservant tout le Grand Montréal</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <div class="logo white">MOVING <span>MTD</span></div>
+                <p class="footer-desc" data-fr="Votre partenaire de confiance pour un déménagement et un entreposage sans tracas à Montréal." data-en="Your trusted partner for hassle-free moving and storage in Montreal.">Votre partenaire de confiance pour un déménagement et un entreposage sans tracas à Montréal.</p>
+            </div>
+            <div>
+                <h4 data-fr="Liens rapides" data-en="Quick Links">Liens rapides</h4>
+                <p>📍 6345 Rue Hamilton, Montréal, QC H3S 1M8</p>
+                <p>📞 <a href="tel:4384052712">(438) 405-2712</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-fr="© 2026 Moving MTD - Montréal, QC. Tous droits réservés." data-en="© 2026 Moving MTD - Montreal, QC. All rights reserved.">© 2026 Moving MTD - Montréal, QC. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'fr';
+
+        function toggleLang() {
+            currentLang = currentLang === 'fr' ? 'en' : 'fr';
+            document.getElementById('lang-btn').textContent = currentLang === 'fr' ? 'EN' : 'FR';
+            
+            document.querySelectorAll('[data-fr]').forEach(el => {
+                el.textContent = el.getAttribute('data-' + currentLang);
+            });
+        }
+    </script>
+
+</body>
+</html>
