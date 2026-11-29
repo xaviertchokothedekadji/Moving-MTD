@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving MTD | Déménagement & Entreposage à Montréal (5.0 ★)</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">MOVING <span>MTD</span></div>
+            <div class="nav-links">
+                <a href="#services" data-fr="Services" data-en="Services">Services</a>
+                <a href="#etapes" data-fr="Fonctionnement" data-en="How it Works">Fonctionnement</a>
+                <a href="#faq" data-fr="FAQ" data-en="FAQ">FAQ</a>
+                <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+                <button id="lang-btn" onclick="toggleLang()">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mise en page Split Hero (2 colonnes) -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <div class="pill-badge" data-fr="🏆 Noté 5,0/5 sur Google (48 avis vérifiés)" data-en="🏆 Rated 5.0/5 on Google (48 verified reviews)">🏆 Noté 5,0/5 sur Google (48 avis vérifiés)</div>
+                <h1 data-fr="Déménagez sans stress partout à Montréal." data-en="Move stress-free anywhere in Montreal.">Déménagez sans stress partout à Montréal.</h1>
+                <p data-fr="Service clé en main de déménagement résidentiel, commercial et d'entreposage sécurisé. Équipe ponctuelle, équipée et respectueuse de vos biens." data-en="Turnkey residential, commercial moving and secure storage services. Punctual, fully equipped team that treats your belongings with care.">Service clé en main de déménagement résidentiel, commercial et d'entreposage sécurisé. Équipe ponctuelle, équipée et respectueuse de vos biens.</p>
+                <div class="hero-buttons">
+                    <a href="tel:4384052712" class="btn-primary" data-fr="Appeler : (438) 405-2712" data-en="Call: (438) 405-2712">Appeler : (438) 405-2712</a>
+                    <a href="#estimation" class="btn-secondary" data-fr="Estimation rapide" data-en="Quick Estimate">Estimation rapide</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="rating-box">
+                    <div class="stars">★★★★★</div>
+                    <div class="score">5.0 / 5.0</div>
+                    <p data-fr="Basé sur 48 avis clients à Montréal" data-en="Based on 48 customer reviews in Montreal">Basé sur 48 avis clients à Montréal</p>
+                </div>
+                <ul class="perks-list">
+                    <li data-fr="✓ Couvertures de protection & sangles incluses" data-en="✓ Moving blankets & straps included">✓ Couvertures de protection & sangles incluses</li>
+                    <li data-fr="✓ Aucun frais caché, tarification transparente" data-en="✓ No hidden fees, transparent pricing">✓ Aucun frais caché, tarification transparente</li>
+                    <li data-fr="✓ Ouvert jusqu'à 20h00 tous les jours" data-en="✓ Open until 8:00 PM daily">✓ Ouvert jusqu'à 20h00 tous les jours</li>
+                    <li data-fr="✓ Espace inclusif et accueillant (LGBTQ+ friendly)" data-en="✓ Inclusive & welcoming business (LGBTQ+ friendly)">✓ Espace inclusif et accueillant (LGBTQ+ friendly)</li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services en cartes (Grille 2x2) -->
+    <section id="services" class="section">
+        <div class="section-header">
+            <span class="subtitle" data-fr="CE QUE NOUS FAISONS" data-en="WHAT WE DO">CE QUE NOUS FAISONS</span>
+            <h2 data-fr="Des solutions adaptées à chaque déménagement" data-en="Tailored solutions for every move">Des solutions adaptées à chaque déménagement</h2>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">🏠</div>
+                <h3 data-fr="Déménagement Résidentiel" data-en="Residential Moving">Déménagement Résidentiel</h3>
+                <p data-fr="Appartements, condos ou maisons complètes. Nous protégeons vos meubles, électroménagers et objets fragiles du départ à l'arrivée." data-en="Apartments, condos, or full houses. We protect your furniture, appliances, and fragile items from start to finish.">Appartements, condos ou maisons complètes. Nous protégeons vos meubles, électroménagers et objets fragiles du départ à l'arrivée.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📦</div>
+                <h3 data-fr="Entreposage Sécurisé" data-en="Secure Storage">Entreposage Sécurisé</h3>
+                <p data-fr="Besoin d'espace entre deux baux ou pendant des rénovations ? Nous proposons des solutions d'entreposage propres et sécurisées." data-en="Need space between leases or during renovations? We offer clean and secure short- or long-term storage solutions.">Besoin d'espace entre deux baux ou pendant des rénovations ? Nous proposons des solutions d'entreposage propres et sécurisées.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏢</div>
+                <h3 data-fr="Déménagement Commercial" data-en="Commercial Moving">Déménagement Commercial</h3>
+                <p data-fr="Transfert rapide de bureaux, commerces et équipements avec un minimum d'interruption pour vos activités." data-en="Fast relocation of offices, retail spaces, and equipment with minimal downtime for your business.">Transfert rapide de bureaux, commerces et équipements avec un minimum d'interruption pour vos activités.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🛋️</div>
+                <h3 data-fr="Transport & Livraison" data-en="Transport & Delivery">Transport & Livraison</h3>
+                <p data-fr="Achat d'un meuble lourd ou d'un électroménager ? Notre équipe assure le transport sécuritaire jusqu'à votre domicile." data-en="Bought a heavy piece of furniture or appliance? Our team ensures safe delivery right to your home.">Achat d'un meuble lourd ou d'un électroménager ? Notre équipe assure le transport sécuritaire jusqu'à votre domicile.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bandeau Étapes -->
+    <section id="etapes" class="steps-section">
+        <div class="section">
+            <div class="section-header">
+                <span class="subtitle" data-fr="SIMPLE ET EFFICACE" data-en="SIMPLE & EFFICIENT">SIMPLE ET EFFICACE</span>
+                <h2 data-fr="Votre déménagement en 3 étapes" data-en="Your move in 3 easy steps">Votre déménagement en 3 étapes</h2>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-item">
+                    <div class="step-num">01</div>
+                    <h3 data-fr="Estimation gratuite" data-en="Free Estimate">Estimation gratuite</h3>
+                    <p data-fr="Appelez-nous au (438) 405-2712 ou remplissez le formulaire ci-dessous avec la taille de votre logement." data-en="Call us at (438) 405-2712 or fill out the form below with your home size.">Appelez-nous au (438) 405-2712 ou remplissez le formulaire ci-dessous avec la taille de votre logement.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">02</div>
+                    <h3 data-fr="Protection & Chargement" data-en="Protection & Loading">Protection & Chargement</h3>
+                    <p data-fr="Nos déménageurs arrivent à l'heure, emballent vos meubles avec soin et optimisent le chargement du camion." data-en="Our movers arrive on time, wrap your furniture carefully, and load the truck efficiently.">Nos déménageurs arrivent à l'heure, emballent vos meubles avec soin et optimisent le chargement du camion.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">03</div>
+                    <h3 data-fr="Installation sur place" data-en="Setup at Destination">Installation sur place</h3>
+                    <p data-fr="Nous plaçons chaque boîte et meuble dans la pièce exacte de votre choix dans votre nouveau chez-vous." data-en="We place every box and piece of furniture in the exact room of your choice in your new home.">Nous plaçons chaque boîte et meuble dans la pièce exacte de votre choix dans votre nouveau chez-vous.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire d'estimation interactif -->
+    <section id="estimation" class="section">
+        <div class="quote-box">
+            <div class="quote-info">
+                <h2 data-fr="Obtenez votre prix rapidement" data-en="Get your quote fast">Obtenez votre prix rapidement</h2>
+                <p data-fr="Sélectionnez vos besoins et appelez-nous directement pour bloquer votre date." data-en="Select your needs and call us directly to lock in your moving date.">Sélectionnez vos besoins et appelez-nous directement pour bloquer votre date.</p>
+                <div class="direct-call">
+                    <span data-fr="Ligne directe (jusqu'à 20h00) :" data-en="Direct line (until 8:00 PM):">Ligne directe (jusqu'à 20h00) :</span>
+                    <a href="tel:4384052712">(438) 405-2712</a>
+                </div>
+            </div>
+
+            <div class="quote-form">
+                <label data-fr="Type de service" data-en="Service Type">Type de service</label>
+                <select id="service-select">
+                    <option value="Studio / 1 ½ - 2 ½">Studio / 1 ½ - 2 ½</option>
