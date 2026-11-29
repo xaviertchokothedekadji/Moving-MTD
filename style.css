@@ -95,12 +95,16 @@ nav {
     color: #ffffff;
 }
 
-/* Hero en 2 colonnes (Split Layout) */
+/* Hero en 2 colonnes avec photo de fond lumineuse */
 .hero {
-    background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
-    padding: 70px 24px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.90) 0%, rgba(239, 246, 255, 0.85) 100%), 
+                url('demenagement.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 24px;
     border-bottom: 1px solid #e2e8f0;
 }
+
 
 .hero-container {
     max-width: 1100px;
